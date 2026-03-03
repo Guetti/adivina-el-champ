@@ -1,0 +1,1036 @@
+﻿{
+  "campeones": {
+    "Aatrox": {
+      "posiciones": ["top"],
+      "region": "runaterra",
+      "genero": "masculino",
+      "especie": "darkin"
+    },
+    "Ahri": {
+      "posiciones": ["mid"],
+      "region": "ionia",
+      "genero": "femenino",
+      "especie": "vastaya"
+    },
+    "Akali": {
+      "posiciones": ["mid", "top"],
+      "region": "ionia",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Akshan": {
+      "posiciones": ["mid", "adc"],
+      "region": "shurima",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Alistar": {
+      "posiciones": ["support", "top"],
+      "region": "runaterra",
+      "genero": "masculino",
+      "especie": "minotauro"
+    },
+    "Ambessa": {
+      "posiciones": ["top", "jungle"],
+      "region": "noxus",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Amumu": {
+      "posiciones": ["jungle", "support"],
+      "region": "shurima",
+      "genero": "masculino",
+      "especie": "no-muerto"
+    },
+    "Anivia": {
+      "posiciones": ["mid", "support"],
+      "region": "freljord",
+      "genero": "femenino",
+      "especie": "semidios"
+    },
+    "Annie": {
+      "posiciones": ["mid", "support"],
+      "region": "noxus",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Aphelios": {
+      "posiciones": ["adc"],
+      "region": "targon",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Ashe": {
+      "posiciones": ["adc"],
+      "region": "freljord",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Aurelion Sol": {
+      "posiciones": ["mid"],
+      "region": "targon",
+      "genero": "masculino",
+      "especie": "dragon celestial"
+    },
+    "Aurora": {
+      "posiciones": ["mid", "top"],
+      "region": "freljord",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Azir": {
+      "posiciones": ["mid"],
+      "region": "shurima",
+      "genero": "masculino",
+      "especie": "ascendido"
+    },
+    "Bardo": {
+      "posiciones": ["support"],
+      "region": "runaterra",
+      "genero": "no aplica",
+      "especie": "entidad celestial"
+    },
+    "Bel\u0027Veth": {
+      "posiciones": ["jungle"],
+      "region": "vacio",
+      "genero": "femenino",
+      "especie": "criatura del vacio"
+    },
+    "Blitzcrank": {
+      "posiciones": ["support"],
+      "region": "zaun",
+      "genero": "no aplica",
+      "especie": "golem mecanico"
+    },
+    "Brand": {
+      "posiciones": ["mid", "support", "jungle"],
+      "region": "freljord",
+      "genero": "masculino",
+      "especie": "magicamente alterado"
+    },
+    "Braum": {
+      "posiciones": ["support"],
+      "region": "freljord",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Briar": {
+      "posiciones": ["jungle"],
+      "region": "noxus",
+      "genero": "femenino",
+      "especie": "magicamente alterado"
+    },
+    "Caitlyn": {
+      "posiciones": ["adc"],
+      "region": "piltover",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Camille": {
+      "posiciones": ["top"],
+      "region": "piltover",
+      "genero": "femenino",
+      "especie": "cyborg"
+    },
+    "Cassiopeia": {
+      "posiciones": ["mid"],
+      "region": "noxus",
+      "genero": "femenino",
+      "especie": "magicamente alterado"
+    },
+    "Chogath": {
+      "posiciones": ["top", "mid"],
+      "region": "vacio",
+      "genero": "no aplica",
+      "especie": "criatura del vacio"
+    },
+    "Corki": {
+      "posiciones": ["mid", "adc"],
+      "region": "bandle",
+      "genero": "masculino",
+      "especie": "yordle"
+    },
+    "Darius": {
+      "posiciones": ["top"],
+      "region": "noxus",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Diana": {
+      "posiciones": ["mid", "jungle"],
+      "region": "targon",
+      "genero": "femenino",
+      "especie": "aspecto"
+    },
+    "Dr. Mundo": {
+      "posiciones": ["top", "jungle"],
+      "region": "zaun",
+      "genero": "masculino",
+      "especie": "magicamente alterado"
+    },
+    "Draven": {
+      "posiciones": ["adc"],
+      "region": "noxus",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Ekko": {
+      "posiciones": ["mid", "jungle"],
+      "region": "zaun",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Elise": {
+      "posiciones": ["jungle"],
+      "region": "islas de la sombra",
+      "genero": "femenino",
+      "especie": "magicamente alterado"
+    },
+    "Evelyn": {
+      "posiciones": ["jungle"],
+      "region": "runaterra",
+      "genero": "femenino",
+      "especie": "demonio"
+    },
+    "Ezreal": {
+      "posiciones": ["adc", "mid"],
+      "region": "piltover",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Fiddlesticks": {
+      "posiciones": ["jungle", "support"],
+      "region": "runaterra",
+      "genero": "no aplica",
+      "especie": "demonio"
+    },
+    "Fiora": {
+      "posiciones": ["top"],
+      "region": "demacia",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Fizz": {
+      "posiciones": ["mid"],
+      "region": "bilgewater",
+      "genero": "masculino",
+      "especie": "yordle"
+    },
+    "Galio": {
+      "posiciones": ["mid", "support"],
+      "region": "demacia",
+      "genero": "masculino",
+      "especie": "golem"
+    },
+    "Gangplank": {
+      "posiciones": ["top"],
+      "region": "bilgewater",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Garen": {
+      "posiciones": ["top"],
+      "region": "demacia",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Gnar": {
+      "posiciones": ["top"],
+      "region": "freljord",
+      "genero": "masculino",
+      "especie": "yordle"
+    },
+    "Gragas": {
+      "posiciones": ["jungle", "top"],
+      "region": "freljord",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Graves": {
+      "posiciones": ["jungle", "adc"],
+      "region": "bilgewater",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Gwen": {
+      "posiciones": ["top"],
+      "region": "islas de la sombra",
+      "genero": "femenino",
+      "especie": "magicamente alterado"
+    },
+    "Hecarim": {
+      "posiciones": ["jungle"],
+      "region": "islas de la sombra",
+      "genero": "masculino",
+      "especie": "no-muerto"
+    },
+    "Heimerdinger": {
+      "posiciones": ["mid", "top", "support"],
+      "region": "piltover",
+      "genero": "masculino",
+      "especie": "yordle"
+    },
+    "Hwei": {
+      "posiciones": ["mid", "support"],
+      "region": "ionia",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Illaoi": {
+      "posiciones": ["top"],
+      "region": "bilgewater",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Irelia": {
+      "posiciones": ["top", "mid"],
+      "region": "ionia",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Ivern": {
+      "posiciones": ["jungle"],
+      "region": "ionia",
+      "genero": "masculino",
+      "especie": "magicamente alterado"
+    },
+    "Janna": {
+      "posiciones": ["support"],
+      "region": "zaun",
+      "genero": "femenino",
+      "especie": "espiritu"
+    },
+    "Jarvan IV": {
+      "posiciones": ["jungle", "top"],
+      "region": "demacia",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Jax": {
+      "posiciones": ["top", "jungle"],
+      "region": "runaterra",
+      "genero": "masculino",
+      "especie": "desconocida"
+    },
+    "Jayce": {
+      "posiciones": ["mid", "top"],
+      "region": "piltover",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Jhin": {
+      "posiciones": ["adc"],
+      "region": "ionia",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Jinx": {
+      "posiciones": ["adc"],
+      "region": "zaun",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Kai\u0027Sa": {
+      "posiciones": ["adc"],
+      "region": "vacio",
+      "genero": "femenino",
+      "especie": "magicamente alterado"
+    },
+    "Kalista": {
+      "posiciones": ["adc"],
+      "region": "islas de la sombra",
+      "genero": "femenino",
+      "especie": "no-muerto"
+    },
+    "Karma": {
+      "posiciones": ["support", "mid"],
+      "region": "ionia",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Karthus": {
+      "posiciones": ["jungle", "mid"],
+      "region": "islas de la sombra",
+      "genero": "masculino",
+      "especie": "no-muerto"
+    },
+    "Kassadin": {
+      "posiciones": ["mid"],
+      "region": "vacio",
+      "genero": "masculino",
+      "especie": "magicamente alterado"
+    },
+    "Katarina": {
+      "posiciones": ["mid"],
+      "region": "noxus",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Kayle": {
+      "posiciones": ["top", "mid"],
+      "region": "demacia",
+      "genero": "femenino",
+      "especie": "aspecto"
+    },
+    "Kayn": {
+      "posiciones": ["jungle"],
+      "region": "ionia",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Kennen": {
+      "posiciones": ["top", "mid"],
+      "region": "ionia",
+      "genero": "masculino",
+      "especie": "yordle"
+    },
+    "Kha\u0027Zix": {
+      "posiciones": ["jungle"],
+      "region": "vacio",
+      "genero": "masculino",
+      "especie": "criatura del vacio"
+    },
+    "Kindred": {
+      "posiciones": ["jungle"],
+      "region": "runaterra",
+      "genero": "no aplica",
+      "especie": "espiritu"
+    },
+    "Kled": {
+      "posiciones": ["top"],
+      "region": "noxus",
+      "genero": "masculino",
+      "especie": "yordle"
+    },
+    "Kog\u0027maw": {
+      "posiciones": ["adc"],
+      "region": "vacio",
+      "genero": "masculino",
+      "especie": "criatura del vacio"
+    },
+    "K\u0027Sante": {
+      "posiciones": ["top"],
+      "region": "shurima",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "LeBlanc": {
+      "posiciones": ["mid"],
+      "region": "noxus",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Lee Sin": {
+      "posiciones": ["jungle"],
+      "region": "ionia",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Leona": {
+      "posiciones": ["support"],
+      "region": "targon",
+      "genero": "femenino",
+      "especie": "aspecto"
+    },
+    "Lillia": {
+      "posiciones": ["jungle"],
+      "region": "ionia",
+      "genero": "femenino",
+      "especie": "espiritu"
+    },
+    "Lissandra": {
+      "posiciones": ["mid"],
+      "region": "freljord",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Lucian": {
+      "posiciones": ["adc"],
+      "region": "demacia",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Lulu": {
+      "posiciones": ["support"],
+      "region": "bandle",
+      "genero": "femenino",
+      "especie": "yordle"
+    },
+    "Lux": {
+      "posiciones": ["mid", "support"],
+      "region": "demacia",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Maestro Yi": {
+      "posiciones": ["jungle"],
+      "region": "ionia",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Malphite": {
+      "posiciones": ["top"],
+      "region": "ixtal",
+      "genero": "masculino",
+      "especie": "elemental"
+    },
+    "Malzahar": {
+      "posiciones": ["mid"],
+      "region": "vacio",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Maokai": {
+      "posiciones": ["jungle", "support", "top"],
+      "region": "islas de la sombra",
+      "genero": "masculino",
+      "especie": "ent"
+    },
+    "Mel": {
+      "posiciones": ["mid", "support"],
+      "region": "noxus",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Milio": {
+      "posiciones": ["support"],
+      "region": "ixtal",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Miss Fortune": {
+      "posiciones": ["adc"],
+      "region": "bilgewater",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Mordekaiser": {
+      "posiciones": ["top"],
+      "region": "noxus",
+      "genero": "masculino",
+      "especie": "no-muerto"
+    },
+    "Morgana": {
+      "posiciones": ["support", "mid"],
+      "region": "demacia",
+      "genero": "femenino",
+      "especie": "aspecto"
+    },
+    "Naafiri": {
+      "posiciones": ["jungle", "mid"],
+      "region": "shurima",
+      "genero": "no aplica",
+      "especie": "darkin"
+    },
+    "Nami": {
+      "posiciones": ["support"],
+      "region": "targon",
+      "genero": "femenino",
+      "especie": "vastaya"
+    },
+    "Nasus": {
+      "posiciones": ["top"],
+      "region": "shurima",
+      "genero": "masculino",
+      "especie": "ascendido"
+    },
+    "Nautilus": {
+      "posiciones": ["support", "jungle", "top"],
+      "region": "bilgewater",
+      "genero": "masculino",
+      "especie": "no-muerto"
+    },
+    "Neeko": {
+      "posiciones": ["mid", "support"],
+      "region": "ixtal",
+      "genero": "femenino",
+      "especie": "vastaya"
+    },
+    "Nidalee": {
+      "posiciones": ["jungle"],
+      "region": "ixtal",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Nilah": {
+      "posiciones": ["adc"],
+      "region": "bilgewater",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Nocturne": {
+      "posiciones": ["jungle", "mid"],
+      "region": "runaterra",
+      "genero": "masculino",
+      "especie": "demonio"
+    },
+    "Nunu y Willump": {
+      "posiciones": ["jungle"],
+      "region": "freljord",
+      "genero": "masculino",
+      "especie": "humano y yeti"
+    },
+    "Olaf": {
+      "posiciones": ["top", "jungle"],
+      "region": "freljord",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Orianna": {
+      "posiciones": ["mid"],
+      "region": "piltover",
+      "genero": "femenino",
+      "especie": "golem mecanico"
+    },
+    "Ornn": {
+      "posiciones": ["top"],
+      "region": "freljord",
+      "genero": "masculino",
+      "especie": "semidios"
+    },
+    "Phanteon": {
+      "posiciones": ["top", "mid", "support"],
+      "region": "targon",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Poppy": {
+      "posiciones": ["top", "support"],
+      "region": "demacia",
+      "genero": "femenino",
+      "especie": "yordle"
+    },
+    "Pyke": {
+      "posiciones": ["support"],
+      "region": "bilgewater",
+      "genero": "masculino",
+      "especie": "no-muerto"
+    },
+    "Qiyana": {
+      "posiciones": ["mid", "jungle"],
+      "region": "ixtal",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Quinn": {
+      "posiciones": ["top"],
+      "region": "demacia",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Rakan": {
+      "posiciones": ["support"],
+      "region": "ionia",
+      "genero": "masculino",
+      "especie": "vastaya"
+    },
+    "Rammus": {
+      "posiciones": ["jungle"],
+      "region": "shurima",
+      "genero": "masculino",
+      "especie": "animal"
+    },
+    "Rek\u0027Sai": {
+      "posiciones": ["jungle"],
+      "region": "vacio",
+      "genero": "femenino",
+      "especie": "criatura del vacio"
+    },
+    "Rell": {
+      "posiciones": ["support"],
+      "region": "noxus",
+      "genero": "femenino",
+      "especie": "magicamente alterado"
+    },
+    "Renata Glasc": {
+      "posiciones": ["support"],
+      "region": "zaun",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Renekton": {
+      "posiciones": ["top"],
+      "region": "shurima",
+      "genero": "masculino",
+      "especie": "ascendido"
+    },
+    "Rengar": {
+      "posiciones": ["jungle", "top"],
+      "region": "ixtal",
+      "genero": "masculino",
+      "especie": "vastaya"
+    },
+    "Riven": {
+      "posiciones": ["top"],
+      "region": "noxus",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Rumble": {
+      "posiciones": ["top", "mid"],
+      "region": "bandle",
+      "genero": "masculino",
+      "especie": "yordle"
+    },
+    "Ryze": {
+      "posiciones": ["mid", "top"],
+      "region": "runaterra",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Samira": {
+      "posiciones": ["adc"],
+      "region": "noxus",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Sejuani": {
+      "posiciones": ["jungle"],
+      "region": "freljord",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Senna": {
+      "posiciones": ["support", "adc"],
+      "region": "islas de la sombra",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Seraphine": {
+      "posiciones": ["support", "mid"],
+      "region": "piltover",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Sett": {
+      "posiciones": ["top"],
+      "region": "ionia",
+      "genero": "masculino",
+      "especie": "vastaya"
+    },
+    "Shaco": {
+      "posiciones": ["jungle", "support"],
+      "region": "runaterra",
+      "genero": "masculino",
+      "especie": "demonio"
+    },
+    "Shen": {
+      "posiciones": ["top"],
+      "region": "ionia",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Shyvana": {
+      "posiciones": ["jungle"],
+      "region": "demacia",
+      "genero": "femenino",
+      "especie": "magicamente alterado"
+    },
+    "Singed": {
+      "posiciones": ["top"],
+      "region": "zaun",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Sion": {
+      "posiciones": ["top"],
+      "region": "noxus",
+      "genero": "masculino",
+      "especie": "no-muerto"
+    },
+    "Sivir": {
+      "posiciones": ["adc"],
+      "region": "shurima",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Skarner": {
+      "posiciones": ["jungle"],
+      "region": "ixtal",
+      "genero": "masculino",
+      "especie": "animal"
+    },
+    "Smolder": {
+      "posiciones": ["adc"],
+      "region": "noxus",
+      "genero": "masculino",
+      "especie": "dragon"
+    },
+    "Sona": {
+      "posiciones": ["support"],
+      "region": "demacia",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Soraka": {
+      "posiciones": ["support"],
+      "region": "targon",
+      "genero": "femenino",
+      "especie": "aspecto"
+    },
+    "Swain": {
+      "posiciones": ["mid", "support"],
+      "region": "noxus",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Sylas": {
+      "posiciones": ["mid", "top"],
+      "region": "demacia",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Syndra": {
+      "posiciones": ["mid"],
+      "region": "ionia",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Tahm Kench": {
+      "posiciones": ["support", "top"],
+      "region": "bilgewater",
+      "genero": "masculino",
+      "especie": "demonio"
+    },
+    "Taliyah": {
+      "posiciones": ["mid", "jungle"],
+      "region": "shurima",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Talon": {
+      "posiciones": ["mid", "jungle"],
+      "region": "noxus",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Taric": {
+      "posiciones": ["support"],
+      "region": "targon",
+      "genero": "masculino",
+      "especie": "aspecto"
+    },
+    "Teemo": {
+      "posiciones": ["top"],
+      "region": "bandle",
+      "genero": "masculino",
+      "especie": "yordle"
+    },
+    "Tresh": {
+      "posiciones": ["support"],
+      "region": "islas de la sombra",
+      "genero": "masculino",
+      "especie": "no-muerto"
+    },
+    "Tristana": {
+      "posiciones": ["adc"],
+      "region": "bandle",
+      "genero": "femenino",
+      "especie": "yordle"
+    },
+    "Trundle": {
+      "posiciones": ["top", "jungle"],
+      "region": "freljord",
+      "genero": "masculino",
+      "especie": "troll"
+    },
+    "Tryndamere": {
+      "posiciones": ["top"],
+      "region": "freljord",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Twisted Fate": {
+      "posiciones": ["mid"],
+      "region": "bilgewater",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Twitch": {
+      "posiciones": ["adc"],
+      "region": "zaun",
+      "genero": "masculino",
+      "especie": "magicamente alterado"
+    },
+    "Udyr": {
+      "posiciones": ["jungle", "top"],
+      "region": "freljord",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Urgot": {
+      "posiciones": ["top"],
+      "region": "zaun",
+      "genero": "masculino",
+      "especie": "cyborg"
+    },
+    "Varus": {
+      "posiciones": ["adc"],
+      "region": "ionia",
+      "genero": "masculino",
+      "especie": "darkin"
+    },
+    "Vayne": {
+      "posiciones": ["adc", "top"],
+      "region": "demacia",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Veigar": {
+      "posiciones": ["mid"],
+      "region": "bandle",
+      "genero": "masculino",
+      "especie": "yordle"
+    },
+    "Vel\u0027Koz": {
+      "posiciones": ["mid", "support"],
+      "region": "vacio",
+      "genero": "no aplica",
+      "especie": "criatura del vacio"
+    },
+    "Vex": {
+      "posiciones": ["mid"],
+      "region": "islas de la sombra",
+      "genero": "femenino",
+      "especie": "yordle"
+    },
+    "Vi": {
+      "posiciones": ["jungle"],
+      "region": "piltover",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Viego": {
+      "posiciones": ["jungle"],
+      "region": "islas de la sombra",
+      "genero": "masculino",
+      "especie": "no-muerto"
+    },
+    "Viktor": {
+      "posiciones": ["mid"],
+      "region": "zaun",
+      "genero": "masculino",
+      "especie": "cyborg"
+    },
+    "Vladimir": {
+      "posiciones": ["mid"],
+      "region": "noxus",
+      "genero": "masculino",
+      "especie": "magicamente alterado"
+    },
+    "Volibear": {
+      "posiciones": ["top", "jungle"],
+      "region": "freljord",
+      "genero": "masculino",
+      "especie": "semidios"
+    },
+    "Warwick": {
+      "posiciones": ["jungle"],
+      "region": "zaun",
+      "genero": "masculino",
+      "especie": "magicamente alterado"
+    },
+    "Wukong": {
+      "posiciones": ["top", "jungle"],
+      "region": "ionia",
+      "genero": "masculino",
+      "especie": "vastaya"
+    },
+    "Xayah": {
+      "posiciones": ["adc"],
+      "region": "ionia",
+      "genero": "femenino",
+      "especie": "vastaya"
+    },
+    "Xerath": {
+      "posiciones": ["mid"],
+      "region": "shurima",
+      "genero": "masculino",
+      "especie": "ascendido"
+    },
+    "Xin Zhao": {
+      "posiciones": ["jungle"],
+      "region": "demacia",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Yasuo": {
+      "posiciones": ["mid", "top"],
+      "region": "ionia",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Yone": {
+      "posiciones": ["mid", "top"],
+      "region": "ionia",
+      "genero": "masculino",
+      "especie": "no-muerto"
+    },
+    "Yorick": {
+      "posiciones": ["top"],
+      "region": "islas de la sombra",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Yunara": {
+      "posiciones": ["mid"],
+      "region": "desconocida",
+      "genero": "femenino",
+      "especie": "desconocida"
+    },
+    "Yuumi": {
+      "posiciones": ["support"],
+      "region": "bandle",
+      "genero": "femenino",
+      "especie": "animal"
+    },
+    "Zaahen": {
+      "posiciones": ["mid"],
+      "region": "desconocida",
+      "genero": "masculino",
+      "especie": "darkin"
+    },
+    "Zac": {
+      "posiciones": ["jungle"],
+      "region": "zaun",
+      "genero": "no aplica",
+      "especie": "experimento quimico"
+    },
+    "Zed": {
+      "posiciones": ["mid"],
+      "region": "ionia",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Zeri": {
+      "posiciones": ["adc"],
+      "region": "zaun",
+      "genero": "femenino",
+      "especie": "humano"
+    },
+    "Ziggs": {
+      "posiciones": ["mid", "adc"],
+      "region": "zaun",
+      "genero": "masculino",
+      "especie": "yordle"
+    },
+    "Zilean": {
+      "posiciones": ["mid", "support"],
+      "region": "runaterra",
+      "genero": "masculino",
+      "especie": "humano"
+    },
+    "Zoe": {
+      "posiciones": ["mid", "support"],
+      "region": "targon",
+      "genero": "femenino",
+      "especie": "aspecto"
+    },
+    "Zyra": {
+      "posiciones": ["support", "mid"],
+      "region": "ixtal",
+      "genero": "femenino",
+      "especie": "planta magica"
+    }
+  }
+}
